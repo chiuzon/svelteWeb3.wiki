@@ -1,0 +1,1 @@
+Some web3-react connectors are not compatible with svelteKit ssr mode. You need to disable ssr locally or globally to use web3-react connectors
